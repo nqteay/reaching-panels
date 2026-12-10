@@ -1,0 +1,6 @@
+# Reaching's artwork (by @samdape) is never part of this repository: ./get-artwork.sh fetches it from its home,
+# github.com/neverblinks/backdrops. Its terms allow using it, not copying it elsewhere (ARTWORK-reaching.md).
+hooks/scene-reaching.js
+hooks/scene-reaching-classic.js
+hooks/*.part
+.DS_Store

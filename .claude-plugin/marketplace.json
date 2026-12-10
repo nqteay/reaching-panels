@@ -1,0 +1,12 @@
+{
+  "name": "reaching-panels",
+  "description": "Reaching Panels: a Claude Code backdrop with live pixel info panels.",
+  "owner": { "name": "nateay", "url": "https://github.com/Nateay0" },
+  "plugins": [
+    {
+      "name": "reaching-panels",
+      "source": "./",
+      "description": "The Reaching backdrop (art by @samdape) with a column of live pixel panels: context, turn timer, cost, $ANT usage speed, git, usage limits, session and terminal."
+    }
+  ]
+}
