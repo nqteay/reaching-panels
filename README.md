@@ -1,6 +1,6 @@
 # Reaching Panels
 
-<sub>**Art source:** *Reaching* by **@samdape**, from [neverblinks/backdrops](https://github.com/neverblinks/backdrops) (`plugins/reaching`). It's downloaded from there by `get-artwork.sh` and never included in this repository.</sub>
+<sub>**Art source:** *Reaching* by **@samdape**, from [neverblinks/backdrops](https://github.com/neverblinks/backdrops#reaching) (`plugins/reaching`). It's downloaded from there by `get-artwork.sh` and never included in this repository.</sub>
 
 A backdrop mod for [Claude Code](https://claude.com/claude-code). It shows the **Reaching** artwork behind your chat:
 the two hands from Michelangelo's *Creation of Adam*, drawn by **@samdape** in dots that turn to ASCII as a wave
@@ -17,11 +17,13 @@ passes. In the top right corner, it adds a column of **live pixel-art panels**:
 <p align="center">
   <img src="assets/panels.png" alt="The panel column: CTX 21%, a TURN hourglass at 00:50, COST $6.84, a $ANT candle chart, then GIT, USAGE, SESSION and TERMINAL windows" width="260">
 </p>
-<p align="center"><sub>The panel column, drawn by the mod on plain black. In Claude Code it sits over the Reaching artwork, top right.</sub></p>
+<p align="center"><sub>The panel column, drawn by the mod on plain black. In Claude Code it sits over the Reaching artwork, top right.<br><b><a href="https://github.com/neverblinks/backdrops#reaching">See the artwork, animated, on the artist's page →</a></b></sub></p>
 
-> **The artwork isn't in this repository.** Its terms let anyone install and use it, but not copy it anywhere
-> else, so each person downloads it from the artist's own repository, [neverblinks/backdrops](https://github.com/neverblinks/backdrops),
-> with one command (step 2 of [Install](#install)). See [Credits and licenses](#credits-and-licenses).
+> **The artwork isn't in this repository, and neither are pictures of it.** Its terms let anyone install and use
+> it, but not copy it anywhere else, so each person downloads it from the artist's own repository,
+> [neverblinks/backdrops](https://github.com/neverblinks/backdrops), with one command (step 2 of [Install](#install)).
+> **To see it first,** look at [Reaching on the artist's page](https://github.com/neverblinks/backdrops#reaching),
+> where it's shown animated. See [Credits and licenses](#credits-and-licenses).
 
 ---
 
